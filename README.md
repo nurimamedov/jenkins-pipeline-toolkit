@@ -56,3 +56,7 @@ physical resource against multiple builds requires a lock shared by those
 builds. A workspace file is not a safe fallback on multiple agents. Webhook
 notifications, authenticated Helm publication and tool selection are future
 extensions, not implemented here.
+
+## License
+
+[MIT](LICENSE). Copyright © 2026 Nuri Mamedov. Keep the copyright and license notice when copying or redistributing substantial portions.
