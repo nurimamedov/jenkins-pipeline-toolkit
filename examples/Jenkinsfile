@@ -1,0 +1,15 @@
+// Configure this repository as a Pipeline shared library named pipeline-toolkit.
+@Library('pipeline-toolkit') _
+
+node('linux') {
+    runDependencyWaves([
+        compile: [run: { echo 'Build a fictional application' }],
+        seed: [run: { echo 'Prepare a fictional database fixture' }],
+        packageDemo: [needs: ['compile', 'seed'], run: {
+            checkout scm
+            sh 'helm lint examples/hello-chart'
+            sh 'mkdir -p dist && helm package examples/hello-chart --destination dist'
+            archiveArtifacts artifacts: 'dist/*.tgz'
+        }]
+    ])
+}
