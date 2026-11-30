@@ -1,10 +1,10 @@
 # Jenkins Pipeline Toolkit
 
-Three small Groovy shared-library steps for a fictional delivery pipeline.
-Written independently as a portfolio example. No production configuration,
-credentials, fixtures or internal links are needed to run the tests.
+Three Groovy steps for a fictional Jenkins pipeline. This standalone example
+includes what you need to run the tests without work configuration,
+credentials or fixtures.
 
-## What it demonstrates
+## Library steps
 
 | Step | Contract |
 | --- | --- |
